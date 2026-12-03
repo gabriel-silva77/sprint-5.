@@ -1,4 +1,4 @@
-// [SPRINT 04 - NOVO] store.js: persistência JSON
+// [SPRINT 04 - HERDADO] store.js: persistência JSON
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
 const PASTA = new URL('./data/', import.meta.url);
